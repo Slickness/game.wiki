@@ -4,7 +4,7 @@ enemy - range,
 
 weapons will get degraded if hit armour
 armour max is 100
-
+ enemy attack will degraded the further you are away
 
 
 note - enemy will only be a certain number above player
